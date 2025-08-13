@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IFRS - Campus Vacaria</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #006633;
+            padding: 15px;
+            text-align: center;
+        }
+        header img {
+            max-width: 160px;
+            height: auto;
+        }
+        header h1 {
+            margin: 10px 0 0;
+            color: white;
+            font-size: 22px;
+            font-weight: normal;
+        }
+        main {
+            max-width: 600px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.08);
+        }
+        main p {
+            line-height: 1.5;
+        }
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .btn {
+            display: block;
+            background-color: #006633;
+            color: white;
+            text-align: center;
+            padding: 14px;
+            margin-top: 18px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: #004d26;
+        }
+        footer {
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+            margin: 30px 0 15px;
+        }
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 18px;
+            }
+            main {
+                margin: 15px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/28/Marca_IFRS_vertical.png" alt="Logo IFRS">
+        <h1>Campus Vacaria</h1>
+    </header>
+
+    <main>
+        <p>Seja bem-vindo(a)! Queremos conhecer você. Preencha os campos abaixo:</p>
+
+        <form>
+            <label for="nome">Qual o seu nome?</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+
+            <label for="cidade">Cidade</label>
+            <input type="text" id="cidade" placeholder="Digite sua cidade">
+
+            <label for="whatsapp">Deseja deixar seu WhatsApp?</label>
+            <input type="tel" id="whatsapp" placeholder="(xx) xxxxx-xxxx">
+        </form>
+
+        <p style="margin-top:20px; font-weight:bold; text-align:center;">
+            Conheça nossos cursos e acompanhe nossos processos seletivos!
+        </p>
+
+        <a href="https://www.ifrs.edu.br/campus/vacaria/cursos/" class="btn" target="_blank">📚 Conhecer Cursos</a>
+        <a href="https://www.ifrs.edu.br/ingresso/" class="btn" target="_blank">📝 Processos Seletivos</a>
+
+        <p style="margin-top: 20px; text-align: center; font-size: 18px; font-weight: bold; color: #006633;">
+            Seu futuro a um clique!<br>Vem pro IFRS!
+        </p>
+    </main>
+
+    <footer>
+        Instituto Federal do Rio Grande do Sul - Campus Vacaria
+    </footer>
+
+</body>
+</html>
+
